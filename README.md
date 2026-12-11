@@ -42,7 +42,7 @@ The main objective is to successfully complete all five stages and achieve victo
 5. Reach the required number of goals before the stage timer expires.
 6. Successfully complete all five stages to win the game.
 
-If the individual ball timer expires, another football is launched. If the stage timer expires before the required number of goals is reached, the player loses.
+If the individual ball timer expires, another football is launched. If you score, ball disappears and a new one is launched immediately. If the stage timer expires before the required number of goals is reached, the player loses.
 
 ## Stage Progression
 
