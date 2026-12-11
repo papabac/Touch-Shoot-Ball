@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b43431c374501cd4ea39c37727d5a9d0, type: 3}
+  m_Name: Stage 5
+  m_EditorClassIdentifier: Assembly-CSharp::StageData
+  stageName: Final Stage!
+  stageDescription: Everything is placed, finish the goal!
+  matchDuration: 60
+  ballDuration: 10
+  targetGoals: 5
+  nextBallDelay: 0.5
+  launchSpeed: 12
+  upwardSpeed: 2
+  useCenterLauncher: 1
+  useLeftLauncher: 1
+  useRightLauncher: 1
+  enableGoalkeeper: 1
+  goalkeeperSpeed: 2
+  enableDefender: 1
+  defenderSpeed: 3
