@@ -10,19 +10,6 @@ Players receive footballs from different launch directions and attempt to score 
 
 The main objective is to successfully complete all five stages and achieve victory.
 
-## Game Information
-
-| Category | Description |
-|---|---|
-| Game Title | Touch Shoot Ball |
-| Genre | Sports / First-Person Challenge |
-| Platform | Windows PC |
-| Game Engine | Unity 6.3 LTS |
-| Programming Language | C# |
-| Game Mode | Single-player |
-| Gameplay Duration | 5 minutes for a successful playthrough |
-| Input | Keyboard and Mouse |
-
 ## Gameplay Features
 
 - First-person player movement and camera controls.
